@@ -70,7 +70,7 @@ public class SentinelCommand implements Callable<Void> {
         }
         switch (command){
             case "scan":
-//                new Scan(p,llm,mockLlm,out,slack,failOn);
+                new Scan(p,llm,mockLlm,out,slack,failOn);
                 Scan.testWalk(p);
                 break;
             case "graph":

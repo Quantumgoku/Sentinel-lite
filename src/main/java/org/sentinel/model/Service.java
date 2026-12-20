@@ -9,6 +9,6 @@ enum kind{
 }
 
 public record Service(String name,kind kind,String source,String namespace,String image,
-                        String command,List<PortMapping> portMappings,List<Map.Entry<String,String>> env,
+                        String command,List<PortMapping> portMappings,EnvironmentalVariable environmentalVariable,
                       boolean privileged, boolean runAsNonRoot) {
 }

@@ -8,4 +8,13 @@ public record Architecture(String root,List<String> files,List<Service> services
     public Architecture(String root) {
         this(root, List.of(), List.of(), List.of(), List.of(), List.of(), List.of(), "");
     }
+
+    public Architecture{
+        files = List.copyOf(files);
+        services = List.copyOf(services);
+        edges = List.copyOf(edges);
+        topics = List.copyOf(topics);
+        endpoints = List.copyOf(endpoints);
+        k8sResources = List.copyOf(k8sResources);
+    }
 }
